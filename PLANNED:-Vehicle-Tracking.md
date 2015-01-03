@@ -12,3 +12,9 @@ To add a vehicle, select from the apps list "Vehicles" and "Add Vehicle". You wi
 * License Plate
 * Authorised driver
 * Starting Mileage
+
+## Recording Mileage
+There are two planned ways for mileage to be tracked by the system. First, the authorised driver(s) may log in to the system and report their mileage themselves. The second method is available to all authorised (administrative) users who can record the mileage manually on for a particular vehicle.
+
+## Reports
+Mileage reports are available for export via the reporting system.
