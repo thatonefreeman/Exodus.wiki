@@ -2,6 +2,9 @@
 ## What is Exodus?
 Exodus is a codename for an IT company management portal. Exodus is based around centralizing the various tracking, reporting and management of IT tickets, clients, invoicing and more.
 
+## Built With
+Exodus is built using the latest stable version of Laravel and Bootstrap.
+
 ## Purpose
 The purpose of Exodus is to make running a small to medium size IT company more efficient. The need first stemmed from the lack of decent software that can be made available online so technicians can manage information on the go.
 
