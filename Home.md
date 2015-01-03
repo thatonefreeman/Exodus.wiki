@@ -1,6 +1,11 @@
-Welcome to the Exodus wiki! 
+# Welcome to Exodus
+## What is Exodus?
+Exodus is a codename for an IT company management portal. Exodus is based around centralizing the various tracking, reporting and management of IT tickets, clients, invoicing and more.
 
-Here you will find documentation on current features and planned features. Features which are currently not developed will be prefixed with "PLANNED: {Page Name}". 
+## Purpose
+The purpose of Exodus is to make running a small to medium size IT company more efficient. The need first steamed from the lack of decent software that can be made available online so technicians can manage information on the go.
 
+## Release Date
+There is currently no planned release date. This is a project I do in my spare time for my own IT company. If you'd like to help contribute please see below.
 ## Contribute
-If you'd like to contribute to this project, please contact me.
+If you'd like to contribute to this project, please contact me. I'd love to work with anyone on this undertaking.
