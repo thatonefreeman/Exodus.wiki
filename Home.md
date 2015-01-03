@@ -3,7 +3,7 @@
 Exodus is a codename for an IT company management portal. Exodus is based around centralizing the various tracking, reporting and management of IT tickets, clients, invoicing and more.
 
 ## Purpose
-The purpose of Exodus is to make running a small to medium size IT company more efficient. The need first steamed from the lack of decent software that can be made available online so technicians can manage information on the go.
+The purpose of Exodus is to make running a small to medium size IT company more efficient. The need first stemmed from the lack of decent software that can be made available online so technicians can manage information on the go.
 
 ## Release Date
 There is currently no planned release date. This is a project I do in my spare time for my own IT company. If you'd like to help contribute please see below.
