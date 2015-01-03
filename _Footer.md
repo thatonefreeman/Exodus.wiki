@@ -1,1 +1,0 @@
-&copy; Matthew Fowler, 2015
